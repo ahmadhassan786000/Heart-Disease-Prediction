@@ -1,5 +1,5 @@
 # Ignore datasets
- datasets/
+datasets/
 
 # Ignore model artifacts
 models/*.pkl
