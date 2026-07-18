@@ -8,7 +8,7 @@ from src.data_cleaning import load_and_clean_data
 st.set_page_config(page_title="Heart Disease Predictor", page_icon="❤️")
 
 MODEL_PATH = Path("models/heart_model.pkl")
-DATASET_PATH = Path("datasets/2022/heart_2022_no_nans.csv")
+DATASET_PATH = Path("datasets/2022/heart_2022_with_nans.csv")
 
 
 def load_model_and_features():

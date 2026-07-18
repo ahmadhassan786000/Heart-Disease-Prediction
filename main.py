@@ -3,7 +3,6 @@ from pathlib import Path
 import joblib
 
 from src.data_cleaning import load_and_clean_data
-from src.eda import create_eda_charts
 from src.evaluate_model import evaluate_models
 from src.feature_engineering import prepare_data
 from src.train_model import train_models
@@ -14,8 +13,6 @@ MODEL_PATH = PROJECT_ROOT / "models" / "heart_model.pkl"
 
 # Load and clean dataset
 df = load_and_clean_data(DATASET_PATH)
-# Create EDA charts
-# create_eda_charts(df)
 
 # # Prepare features
 X_train, X_test, y_train, y_test = prepare_data(df)
