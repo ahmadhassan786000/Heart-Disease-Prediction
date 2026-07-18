@@ -1,0 +1,9 @@
+# Ignore datasets
+ datasets/
+
+# Ignore model artifacts
+models/*.pkl
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
